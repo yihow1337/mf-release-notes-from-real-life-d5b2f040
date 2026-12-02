@@ -1,0 +1,1 @@
+LAUNDRY-412: chair merged the clean and dirty piles without conflict resolution. Sorting deferred to runtime, by smell.
